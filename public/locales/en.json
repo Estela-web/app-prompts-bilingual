@@ -1,0 +1,42 @@
+{
+  "app_title": "Smart Prompt Generator",
+  "app_subtitle": "Create tailored AI prompts to transform key areas of your SME or retail business.",
+  "document_title": "Smart Prompt Generator for SMEs",
+  "label_area": "Business Area",
+  "area_options": [
+    "Marketing & Communications",
+    "Sales & Commercial Strategy",
+    "Customer Service",
+    "Operations & Logistics",
+    "Human Resources",
+    "Finance & Administration"
+  ],
+  "label_reto": "Main Challenge to Solve",
+  "placeholder_reto": "E.g., Increase brand awareness",
+  "label_tipo_pyme": "Company Type & Ideal Customer",
+  "placeholder_tipo_pyme": "E.g., Eco-friendly products shop for families",
+  "label_tecnica": "Prompting Technique",
+  "tecnica_options": [
+    "DRCA",
+    "One-Shot",
+    "Chain of Thought",
+    "EGI",
+    "Self-diagnosis",
+    "Reverse Engineering",
+    "Precision Syntax"
+  ],
+  "label_tono": "Communication Tone",
+  "tono_options": [
+    "Warm & inspiring",
+    "Professional & solution-oriented",
+    "Formal & corporate",
+    "Creative & original",
+    "Technical & detailed"
+  ],
+  "generate_button": "Generate Prompt",
+  "result_title": "Generated Prompt",
+  "copy_button": "Copy",
+  "copy_title": "Copy to clipboard",
+  "prompt_default_text": "The generated prompt will appear here. Fill in the form and click \"Generate Prompt\" to start.",
+  "language_selector": "Language"
+}

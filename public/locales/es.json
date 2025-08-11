@@ -1,0 +1,42 @@
+{
+  "app_title": "Generador de Prompts Inteligentes",
+  "app_subtitle": "Crea prompts de IA personalizados para transformar áreas clave de tu PYME o negocio retail.",
+  "document_title": "Generador de Prompts Inteligentes para PYMES",
+  "label_area": "Área de Negocio",
+  "area_options": [
+    "Marketing y Comunicación",
+    "Ventas y Estrategia Comercial",
+    "Atención al Cliente",
+    "Operaciones y Logística",
+    "Recursos Humanos",
+    "Finanzas y Administración"
+  ],
+  "label_reto": "Reto Principal a Resolver",
+  "placeholder_reto": "Ej: Aumentar el reconocimiento de marca",
+  "label_tipo_pyme": "Tipo de Empresa y Cliente Ideal",
+  "placeholder_tipo_pyme": "Ej: Tienda de productos ecológicos para familias",
+  "label_tecnica": "Técnica de Prompting",
+  "tecnica_options": [
+    "DRCA",
+    "One-Shot",
+    "Chain of Thought",
+    "EGI",
+    "Autodiagnóstico",
+    "Ingeniería Inversa",
+    "Sintaxis de Precisión"
+  ],
+  "label_tono": "Tono de Comunicación",
+  "tono_options": [
+    "Cercano e inspirador",
+    "Profesional y resolutivo",
+    "Formal y corporativo",
+    "Creativo y original",
+    "Técnico y detallado"
+  ],
+  "generate_button": "Generar Prompt",
+  "result_title": "Prompt Generado",
+  "copy_button": "Copiar",
+  "copy_title": "Copiar al portapapeles",
+  "prompt_default_text": "El prompt generado aparecerá aquí. Completa el formulario y haz clic en \"Generar Prompt\" para comenzar.",
+  "language_selector": "Idioma"
+}
